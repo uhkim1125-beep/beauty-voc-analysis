@@ -18,42 +18,89 @@ header p { font-size: 0.95rem; opacity: 0.95; }
 
 main { max-width: 1600px; margin: 0 auto; padding: 36px 40px; }
 
+.filter-section {
+  background: white;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+  margin-bottom: 32px;
+}
+
+.filter-title {
+  font-size: 0.95rem;
+  font-weight: 700;
+  margin-bottom: 16px;
+  color: #c17a6b;
+}
+
+.filter-buttons {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.filter-btn {
+  padding: 12px 16px;
+  border: 2px solid #e5e7eb;
+  border-radius: 8px;
+  background: white;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 0.9rem;
+  font-family: 'Noto Sans KR';
+  transition: all 0.2s;
+}
+
+.filter-btn:hover {
+  border-color: #c17a6b;
+  background: #fce9e6;
+}
+
+.filter-btn.active {
+  background: #c17a6b;
+  color: white;
+  border-color: #c17a6b;
+}
+
 .kpi-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-bottom: 32px; }
 .kpi-card { background: white; padding: 24px; border-radius: 12px; box-shadow: 0 2px 12px rgba(0,0,0,0.08); border-top: 4px solid #c17a6b; text-align: center; }
-.kpi-val { font-size: 2rem; font-weight: 800; color: #c17a6b; margin: 12px 0; font-family: 'Noto Sans KR'; }
-.kpi-lbl { font-size: 0.85rem; color: #6b7280; font-weight: 600; font-family: 'Noto Sans KR'; }
+.kpi-val { font-size: 2rem; font-weight: 800; color: #c17a6b; margin: 12px 0; }
+.kpi-lbl { font-size: 0.85rem; color: #6b7280; font-weight: 600; }
 
-.section-title { font-size: 1.2rem; font-weight: 700; margin: 32px 0 20px 0; font-family: 'Noto Sans KR'; }
+.section-title { font-size: 1.2rem; font-weight: 700; margin: 32px 0 20px 0; }
 
 .row { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 20px; margin-bottom: 24px; }
 .row.full { grid-template-columns: 1fr; }
 
 .card { background: white; padding: 24px; border-radius: 12px; box-shadow: 0 2px 12px rgba(0,0,0,0.08); }
-.card-title { font-size: 1rem; font-weight: 700; margin-bottom: 18px; padding-bottom: 12px; border-bottom: 2px solid #fce9e6; font-family: 'Noto Sans KR'; }
+.card-title { font-size: 1rem; font-weight: 700; margin-bottom: 18px; padding-bottom: 12px; border-bottom: 2px solid #fce9e6; }
 
 .chart-wrapper { position: relative; height: 300px; }
 
 .option-header { background: #fce9e6; padding: 20px; border-radius: 12px; margin-bottom: 20px; border-left: 4px solid #c17a6b; }
-.option-title { font-size: 0.95rem; font-weight: 700; color: #c17a6b; margin-bottom: 12px; font-family: 'Noto Sans KR'; }
+.option-title { font-size: 0.95rem; font-weight: 700; color: #c17a6b; margin-bottom: 12px; }
 
 .option-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 12px; }
 .stat-item { text-align: center; }
-.stat-label { font-size: 0.8rem; color: #6b7280; margin-bottom: 4px; font-family: 'Noto Sans KR'; }
-.stat-value { font-size: 1.4rem; font-weight: 800; color: #c17a6b; font-family: 'Noto Sans KR'; }
+.stat-label { font-size: 0.8rem; color: #6b7280; margin-bottom: 4px; }
+.stat-value { font-size: 1.4rem; font-weight: 800; color: #c17a6b; }
 
-.insight-box { background: #fce9e6; border-left: 4px solid #c17a6b; padding: 14px; border-radius: 6px; margin: 10px 0; font-size: 0.85rem; line-height: 1.6; font-family: 'Noto Sans KR'; }
+.insight-box { background: #fce9e6; border-left: 4px solid #c17a6b; padding: 14px; border-radius: 6px; margin: 10px 0; font-size: 0.85rem; line-height: 1.6; }
 .insight-box.neg { background: #fee2e2; border-left-color: #ef4444; }
 
-table { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin-top: 12px; font-family: 'Noto Sans KR'; }
+table { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin-top: 12px; }
 th { background: #fce9e6; color: #c17a6b; padding: 12px; text-align: left; font-weight: 700; }
 td { padding: 12px; border-bottom: 1px solid #e5e7eb; }
 tr:hover { background: #faf9f7; }
 
-.badge { display: inline-block; padding: 4px 10px; border-radius: 16px; font-size: 0.7rem; font-weight: 600; font-family: 'Noto Sans KR'; }
+.badge { display: inline-block; padding: 4px 10px; border-radius: 16px; font-size: 0.7rem; font-weight: 600; }
 .badge-pos { background: #d1fae5; color: #10b981; }
 .badge-neg { background: #fee2e2; color: #ef4444; }
 
-footer { text-align: center; padding: 40px 20px; color: #6b7280; font-size: 0.85rem; border-top: 1px solid #e5e7eb; margin-top: 40px; font-family: 'Noto Sans KR'; }
+footer { text-align: center; padding: 40px 20px; color: #6b7280; font-size: 0.85rem; border-top: 1px solid #e5e7eb; margin-top: 40px; }
+
+.hidden { display: none !important; }
 
 @media(max-width: 1200px) { .row { grid-template-columns: 1fr 1fr; } }
 @media(max-width: 768px) { .row { grid-template-columns: 1fr; } .kpi-grid { grid-template-columns: 1fr 1fr; } .option-stats { grid-template-columns: 1fr 1fr; } }
@@ -67,6 +114,11 @@ footer { text-align: center; padding: 40px 20px; color: #6b7280; font-size: 0.85
 </header>
 
 <main>
+  <div class="filter-section">
+    <div class="filter-title">🎨 색상 선택</div>
+    <div class="filter-buttons" id="filterButtons"></div>
+  </div>
+
   <div id="kpiGrid"></div>
   <div id="analysisContainer"></div>
 </main>
@@ -76,7 +128,6 @@ footer { text-align: center; padding: 40px 20px; color: #6b7280; font-size: 0.85
 </footer>
 
 <script>
-// ✅ Base64 데이터 (UTF-8로 인코딩됨)
 const DATA_BASE64 = "eyJ2b2MiOiB7IuuwnOumvOyEsSI6IHsiaWNvbiI6ICLwn5aM77iPIiwgImZ1bGwiOiAi7Y6067CU66W06riwIOyJrOyatCDsoJXrj4QiLCAicG9zIjogWyLrsJzrprzshLEiLCAi67Cc66CkIiwgIuyemCDtjrTsoLgiLCAi67aA65Oc65+96rKMIl0sICJuZWciOiBbIu2OtOyngOq4sCDslrTroKQiLCAi64GI6riwIl19LCAi67CA7LCp66ClIjogeyJpY29uIjogIvCfk4wiLCAiZnVsbCI6ICLslrzqtbTsl5Ag7J6YIOu2meuKlCDsoJXrj4QiLCAicG9zIjogWyLrsIDssKkiLCAi67CA66CkIiwgIuu2mSJdLCAibmVnIjogWyLrlqjslrQiLCAi6rCA66OoIl19LCAi7Luk67KE66ClIjogeyJpY29uIjogIuKcqCIsICJmdWxsIjogIu2UvOu2gCDqsrDsoJAg7Luk67KEIOygleuPhCIsICJwb3MiOiBbIuy7pOuyhCIsICLrja4iXSwgIm5lZyI6IFsi7Luk67KEIOyVvSIsICLslYgg6rCA66CkIl19LCAi7IOJ6rCQIjogeyJpY29uIjogIvCfjqgiLCAiZnVsbCI6ICLsg4nsg4Eg7J6Q7Jew7Iqk65+s7JuAIiwgInBvcyI6IFsi7IOJ6rCQIiwgIu2GpOydtCDrp54iLCAi7ZmU7IKsIl0sICJuZWciOiBbIuyDiSDslYgg66eeIiwgIuyWtOuRkCJdfSwgIuycoOyngOugpSI6IHsiaWNvbiI6ICLij7AiLCAiZnVsbCI6ICLsmKTrnpgg7KeA7IaN65CY64qUIOygleuPhCIsICJwb3MiOiBbIuycoOyngCIsICLsmKTrnpgiXSwgIm5lZyI6IFsi7J6YIOyngOybjCIsICLquIjrsKkiXX0sICLrrLTqsbDsm4AiOiB7Imljb24iOiAi8J+SqCIsICJmdWxsIjogIuqwgOuyvOyatCDsoJXrj4QiLCAicG9zIjogWyLqsIDrs40iLCAi7Y647ZW0Il0sICJuZWciOiBbIuustOqxsCIsICLthYHthYEiXX0sICLsnpDsl7DsiqTrn6zsm4AiOiB7Imljb24iOiAi8J+MvyIsICJmdWxsIjogIu2ZlOyepe2VnCDti7Ag7JWIIOuCmOuKlCDsoJXrj4QiLCAicG9zIjogWyLsnpDsl7DsiqTrn6wiXSwgIm5lZyI6IFsi7YuwIOuCqCIsICLrj4Trk5zrnbwiXX0sICLtlLzrtoDslYjsoJUiOiB7Imljb24iOiAi8J+boe+4jyIsICJmdWxsIjogIu2UvOu2gCDsnpDqt7kg7JeG64qUIOygleuPhCIsICJwb3MiOiBbIuyekOq3uSDsl4YiLCAi7Iic7ZWoIl0sICJuZWciOiBbIuyekOq3uSIsICLrlLDqsJEiXX0sICLthqTsoJXrpqwiOiB7Imljb24iOiAi8J+RqeKAjfCfprAiLCAiZnVsbCI6ICLthqQg7KCV66asIO2aqOqzvCIsICJwb3MiOiBbIu2GpCDsoJXrpqwiLCAi67O07KCVIl0sICJuZWciOiBbIu2GpCDrqrsiXX0sICLqsIDshLHruYQiOiB7Imljb24iOiAi8J+SsCIsICJmdWxsIjogIuqwgOqyqSDrjIDruYQg66eM7KGxIiwgInBvcyI6IFsi6rCA7ISx67mEIiwgIuyggOugtCIsICLstpTsspwiXSwgIm5lZyI6IFsi67mE7Iu8IiwgIuyVhOq5nSJdfX0sICJhbmFseXNpcyI6IHsi7IOJ7IOBOiAxN+2YuCDrsJ3snYDrsqDsnbTsp4BfSTYxMzgiOiB7InRvdGFsIjogMTMyNCwgImF2ZyI6IDQuNzY5NjM3NDYyMjM1NjQ5LCAic2NvcmVzIjogWzAsIDcsIDcsIDM4LCAxODAsIDEwOTJdLCAidm9jIjogeyLrsJzrprzshLEiOiB7InAiOiAxMzUsICJuIjogMCwgImNudCI6IDEzNX0sICLrsIDssKnroKUiOiB7InAiOiA3NCwgIm4iOiA3LCAiY250IjogODF9LCAi7Luk67KE66ClIjogeyJwIjogMTU3LCAibiI6IDAsICJjbnQiOiAxNTd9LCAi7IOJ6rCQIjogeyJwIjogMzksICJuIjogNDgsICJjbnQiOiA4N30sICLsnKDsp4DroKUiOiB7InAiOiA1MCwgIm4iOiAzLCAiY250IjogNTN9LCAi66y06rGw7JuAIjogeyJwIjogMTksICJuIjogNywgImNudCI6IDI2fSwgIuyekOyXsOyKpOufrOybgCI6IHsicCI6IDI0LCAibiI6IDIsICJjbnQiOiAyNn0sICLtlLzrtoDslYjsoJUiOiB7InAiOiAwLCAibiI6IDEsICJjbnQiOiAxfSwgIu2GpOygleumrCI6IHsicCI6IDMsICJuIjogMCwgImNudCI6IDN9LCAi6rCA7ISx67mEIjogeyJwIjogMTA1LCAibiI6IDYsICJjbnQiOiAxMTF9fX0sICLsg4nsg4E6IDIx7Zi4IO2ZlOyCrO2VnOuyoOydtOyngF9JNjEzOSI6IHsidG90YWwiOiAxNDI0LCAiYXZnIjogNC43OTQyNDE1NzMwMzM3MDgsICJzY29yZXMiOiBbMCwgMywgMSwgNDUsIDE4OCwgMTE4N10sICJ2b2MiOiB7IuuwnOumvOyEsSI6IHsicCI6IDEzOSwgIm4iOiAwLCAiY250IjogMTM5fSwgIuuwgOywqeugpSI6IHsicCI6IDY4LCAibiI6IDEzLCAiY250IjogODF9LCAi7Luk67KE66ClIjogeyJwIjogMTk0LCAibiI6IDAsICJjbnQiOiAxOTR9LCAi7IOJ6rCQIjogeyJwIjogNDUsICJuIjogMzgsICJjbnQiOiA4M30sICLsnKDsp4DroKUiOiB7InAiOiA2OSwgIm4iOiAyLCAiY250IjogNzF9LCAi66y06rGw7JuAIjogeyJwIjogMjIsICJuIjogMywgImNudCI6IDI1fSwgIuyekOyXsOyKpOufrOybgCI6IHsicCI6IDIyLCAibiI6IDAsICJjbnQiOiAyMn0sICLtlLzrtoDslYjsoJUiOiB7InAiOiAwLCAibiI6IDgsICJjbnQiOiA4fSwgIu2GpOygleumrCI6IHsicCI6IDgsICJuIjogMCwgImNudCI6IDh9LCAi6rCA7ISx67mEIjogeyJwIjogMTAyLCAibiI6IDIsICJjbnQiOiAxMDR9fX0sICLsg4nsg4E6IDIz7Zi4IOywqOu2hO2VnOuyoOydtOyngF9JNjE0MSI6IHsidG90YWwiOiA1MTcsICJhdmciOiA0LjgzMzY1NTcwNTk5NjEzMSwgInNjb3JlcyI6IFswLCAwLCAwLCAxNSwgNTYsIDQ0Nl0sICJ2b2MiOiB7IuuwnOumvOyEsSI6IHsicCI6IDQxLCAibiI6IDAsICJjbnQiOiA0MX0sICLrsIDssKnroKUiOiB7InAiOiAyMywgIm4iOiAzLCAiY250IjogMjZ9LCAi7Luk67KE66ClIjogeyJwIjogNTcsICJuIjogMCwgImNudCI6IDU3fSwgIuyDieqwkCI6IHsicCI6IDQsICJuIjogMTQsICJjbnQiOiAxOH0sICLsnKDsp4DroKUiOiB7InAiOiAxOSwgIm4iOiAyLCAiY250IjogMjF9LCAi66y06rGw7JuAIjogeyJwIjogMTEsICJuIjogMCwgImNudCI6IDExfSwgIuyekOyXsOyKpOufrOybgCI6IHsicCI6IDUsICJuIjogMCwgImNudCI6IDV9LCAi7ZS867aA7JWI7KCVIjogeyJwIjogMCwgIm4iOiAwLCAiY250IjogMH0sICLthqTsoJXrpqwiOiB7InAiOiAzLCAibiI6IDAsICJjbnQiOiAzfSwgIuqwgOyEseu5hCI6IHsicCI6IDMwLCAibiI6IDIsICJjbnQiOiAzMn19fSwgIuyDieyDgTogMjLtmLgg7J2A7J2A7ZWc67Kg7J207KeAX0k2MTQwIjogeyJ0b3RhbCI6IDg3NSwgImF2ZyI6IDQuNzg4NTcxNDI4NTcxNDI4LCAic2NvcmVzIjogWzAsIDIsIDAsIDIyLCAxMzMsIDcxOF0sICJ2b2MiOiB7IuuwnOumvOyEsSI6IHsicCI6IDk4LCAibiI6IDAsICJjbnQiOiA5OH0sICLrsIDssKnroKUiOiB7InAiOiAzOCwgIm4iOiAxMCwgImNudCI6IDQ4fSwgIuy7pOuyhOugpSI6IHsicCI6IDEwOCwgIm4iOiAwLCAiY250IjogMTA4fSwgIuyDieqwkCI6IHsicCI6IDE1LCAibiI6IDE2LCAiY250IjogMzF9LCAi7Jyg7KeA66ClIjogeyJwIjogMjEsICJuIjogMiwgImNudCI6IDIzfSwgIuustOqxsOybgCI6IHsicCI6IDE0LCAibiI6IDUsICJjbnQiOiAxOX0sICLsnpDsl7DsiqTrn6zsm4AiOiB7InAiOiAyNSwgIm4iOiAwLCAiY250IjogMjV9LCAi7ZS867aA7JWI7KCVIjogeyJwIjogMCwgIm4iOiAxLCAiY250IjogMX0sICLthqTsoJXrpqwiOiB7InAiOiAxLCAibiI6IDAsICJjbnQiOiAxfSwgIuqwgOyEseu5hCI6IHsicCI6IDY5LCAibiI6IDQsICJjbnQiOiA3M319fX19";
 
 function decodeUTF8(base64) {
@@ -88,27 +139,45 @@ function decodeUTF8(base64) {
   return new TextDecoder('utf-8').decode(bytes);
 }
 
-function init() {
+let currentOption = null;
+let data = null;
+
+function filterByOption(optName) {
+  currentOption = optName;
+  
+  document.querySelectorAll('.filter-btn').forEach(btn => {
+    if(btn.dataset.option === optName) {
+      btn.classList.add('active');
+    } else {
+      btn.classList.remove('active');
+    }
+  });
+  
+  renderAnalysis();
+}
+
+function renderAnalysis() {
   try {
-    // ✅ UTF-8로 디코딩 (중요!)
-    const jsonStr = decodeUTF8(DATA_BASE64);
-    const data = JSON.parse(jsonStr);
-    
     const voc = data.voc;
     const analysis = data.analysis;
     
+    let displayData = analysis;
+    if(currentOption) {
+      displayData = {[currentOption]: analysis[currentOption]};
+    }
+    
     // KPI
     let totalReviews = 0, totalScore = 0;
-    Object.values(analysis).forEach(opt => {
+    Object.values(displayData).forEach(opt => {
       totalReviews += opt.total;
       totalScore += opt.avg * opt.total;
     });
     const avgScore = (totalScore / totalReviews).toFixed(2);
     
     let kpiHtml = '<div class="kpi-grid">';
-    kpiHtml += '<div class="kpi-card"><div class="kpi-val">' + totalReviews.toLocaleString() + '</div><div class="kpi-lbl">총 리뷰 수</div></div>';
+    kpiHtml += '<div class="kpi-card"><div class="kpi-val">' + totalReviews.toLocaleString() + '</div><div class="kpi-lbl">리뷰 수</div></div>';
     kpiHtml += '<div class="kpi-card"><div class="kpi-val">' + avgScore + '⭐</div><div class="kpi-lbl">평균 점수</div></div>';
-    kpiHtml += '<div class="kpi-card"><div class="kpi-val">' + Object.keys(analysis).length + '</div><div class="kpi-lbl">분석 색상</div></div>';
+    kpiHtml += '<div class="kpi-card"><div class="kpi-val">' + Object.keys(displayData).length + '</div><div class="kpi-lbl">색상</div></div>';
     kpiHtml += '<div class="kpi-card"><div class="kpi-val">' + Object.keys(voc).length + '</div><div class="kpi-lbl">VOC 항목</div></div>';
     kpiHtml += '</div>';
     
@@ -118,8 +187,8 @@ function init() {
     let html = '';
     let chartList = [];
     
-    Object.keys(analysis).sort((a, b) => analysis[b].total - analysis[a].total).forEach((optName, idx) => {
-      const opt = analysis[optName];
+    Object.keys(displayData).sort((a, b) => displayData[b].total - displayData[a].total).forEach((optName, idx) => {
+      const opt = displayData[optName];
       const shortName = optName.split('_')[0].replace('색상: ', '');
       
       // 강점/약점
@@ -170,9 +239,9 @@ function init() {
       }
       html += '</div>';
       
-      // 차트
+      // 차트 (이모티콘 제거, 항목명만 표시)
       const chartId = 'chart_' + idx;
-      chartList.push({id: chartId, opt: opt, vocData: voc});
+      chartList.push({id: chartId, opt: opt, vocData: voc, vocNames: Object.keys(voc)});
       html += '<div class="card"><div class="card-title">📊 VOC 분포</div><div class="chart-wrapper"><canvas id="' + chartId + '"></canvas></div></div>';
       
       // 약점
@@ -229,10 +298,10 @@ function init() {
         const vocPos = [];
         const vocNeg = [];
         
-        Object.keys(item.vocData).forEach(vocName => {
+        item.vocNames.forEach(vocName => {
           const vocAnalysis = item.opt.voc[vocName];
           if(vocAnalysis.cnt > 0) {
-            vocLabels.push(item.vocData[vocName].icon);
+            vocLabels.push(vocName);  // 이모티콘 제거, 항목명만 표시
             vocPos.push(vocAnalysis.p);
             vocNeg.push(vocAnalysis.n);
           }
@@ -252,13 +321,46 @@ function init() {
             responsive: true,
             maintainAspectRatio: false,
             plugins: {legend: {position: 'bottom'}},
-            scales: {x: {stacked: false}, y: {beginAtZero: true}}
+            scales: {
+              x: {
+                stacked: false,
+                ticks: {
+                  font: {family: "'Noto Sans KR'", size: 11}
+                }
+              },
+              y: {beginAtZero: true}
+            }
           }
         });
       });
-    }, 500);
+    }, 300);
     
-    console.log('✅ 분석 완료 - 한글 완벽 처리됨');
+  } catch(e) {
+    console.error('오류:', e);
+  }
+}
+
+function init() {
+  try {
+    const jsonStr = decodeUTF8(DATA_BASE64);
+    data = JSON.parse(jsonStr);
+    
+    const analysis = data.analysis;
+    
+    // 필터 버튼 생성
+    let filterHtml = '';
+    filterHtml += '<button class="filter-btn active" data-option="all" onclick="filterByOption(null)">📊 전체 보기</button>';
+    
+    Object.keys(analysis).sort((a, b) => analysis[b].total - analysis[a].total).forEach(optName => {
+      const shortName = optName.split('_')[0].replace('색상: ', '');
+      filterHtml += '<button class="filter-btn" data-option="' + optName + '" onclick="filterByOption(\''+optName+'\')">🎨 ' + shortName + '</button>';
+    });
+    
+    document.getElementById('filterButtons').innerHTML = filterHtml;
+    
+    renderAnalysis();
+    
+    console.log('✅ 분석 완료');
     
   } catch(e) {
     console.error('❌ 오류:', e);
