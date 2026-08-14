@@ -171,7 +171,26 @@
     color:var(--ink-soft);
     font-size:15px;
     max-width:60ch;
+    margin:0 0 12px;
+  }
+  .case-card p.takeaway{
+    font-size:14px;
+    color:var(--ink);
+    max-width:60ch;
     margin:0 0 20px;
+    padding-left:11px;
+    border-left:2px solid var(--tag);
+    font-weight:600;
+  }
+  .case-card p.takeaway em{
+    font-family:'IBM Plex Mono',monospace;
+    font-style:normal;
+    font-size:11px;
+    letter-spacing:0.1em;
+    color:var(--tag-dark);
+    display:block;
+    margin-bottom:3px;
+    font-weight:600;
   }
   .case-stats{
     display:flex;
@@ -296,9 +315,8 @@
     <div class="eyebrow">Beauty · MD Portfolio</div>
     <h1 class="display">데이터로 증명하는<br>상품 기획</h1>
     <p class="lead">
-      왜 팔리고, 왜 팔리지 않는지는 숫자를 뜯어봐야 보입니다.
-      뷰티 키워드·리뷰 VOC·톡딜 판매 데이터를 직접 분석해
-      상품 운영에 바로 쓸 수 있는 인사이트로 정리한 프로젝트 3건입니다.
+      뷰티 키워드 · 리뷰 VOC · 톡딜 판매 데이터를 직접 분석해
+      상품 운영에 바로 쓸 수 있는 결론까지 정리한 프로젝트 3건.
     </p>
     <div class="barcode" aria-hidden="true">
       <i style="height:60%;width:2px;"></i><i style="height:100%;"></i><i style="height:45%;"></i>
@@ -326,12 +344,14 @@
 
     <a class="case-card" href="keyword_analysis.html" target="_blank" rel="noopener">
       <div class="sku">SKU-01 · Keyword Intelligence</div>
-      <h3>뷰티 카테고리별 키워드 분석(12개의 뷰티 카테고리)</h3>
+      <h3>뷰티 12개 카테고리 키워드 분석</h3>
       <p class="desc">
-        화장품/미용 12개 2차 카테고리, 총 5,389개 키워드를 브랜드 포함 여부로
-        분리해 카테고리별 시장 구조·제품군·효능·성분 수요를 분석하고,
-        상품명에 쓸 수 있는 롱테일 기회 키워드와 MD 우선 추천 키워드를
-        도출했습니다.
+        키워드 5,389개를 브랜드 포함 여부로 분리해, 카테고리별 진입 난이도와
+        제품군·효능·성분 수요를 비교했습니다.
+      </p>
+      <p class="takeaway">
+        <em>RESULT</em>
+        12개 카테고리별 키워드 분석 · 브랜드 점유율 · 상품명용 롱테일 키워드 도출
       </p>
       <div class="case-stats">
         <div><b>5,389건</b>분석 키워드</div>
@@ -349,9 +369,12 @@
       <div class="sku">SKU-02 · VOC Review Analysis</div>
       <h3>톤업크림 VOC 리뷰 분석 (옵션별)</h3>
       <p class="desc">
-        리뷰 4,140건을 색상 옵션 4종으로 나눠 발림성·밀착력·커버력·색감 등
-        10개 속성으로 자동 분류하고, 옵션별 평균 평점과 긍/부정 언급 비율을
-        비교해 옵션 확장 및 개선 우선순위를 도출했습니다.
+        리뷰 4,140건을 색상 옵션 4종 × 속성 10개(발림성·밀착력·커버력 등)로
+        자동 분류해 옵션별 만족·불만을 비교했습니다.
+      </p>
+      <p class="takeaway">
+        <em>RESULT</em>
+        옵션별 만족·불만족 키워드 · 제품 개선 포인트 도출
       </p>
       <div class="case-stats">
         <div><b>4,140건</b>총 리뷰</div>
@@ -369,9 +392,11 @@
       <div class="sku">SKU-03 · Commerce Analytics</div>
       <h3>카카오 톡딜 뷰티 상품 분석</h3>
       <p class="desc">
-        톡딜 뷰티 카테고리 상품 89개의 판매량·리뷰·만족률을 교차 분석해,
-        판매는 높지만 리뷰가 적은 신규 진입 기회 상품과 이미 검증된
-        인기 상품을 구분했습니다.
+        톡딜 뷰티 상품 89개의 판매량·리뷰·만족률을 교차 분석했습니다.
+      </p>
+      <p class="takeaway">
+        <em>RESULT</em>
+        상품별 판매·리뷰·만족률 교차 분석 · 신규 진입 기회 상품 선별
       </p>
       <div class="case-stats">
         <div><b>89개</b>분석 상품 수</div>
