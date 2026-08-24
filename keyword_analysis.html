@@ -6,11 +6,11 @@
 <title>뷰티 키워드 인텔리전스 | 2차 카테고리별 분석</title>
 <style>
 :root{
-  --bg-0:#0a0e17; --bg-1:#0f1420;
-  --panel:rgba(255,255,255,0.045);
-  --panel-border:rgba(255,255,255,0.09);
-  --panel-hi:rgba(255,255,255,0.08);
-  --ink-0:#eef1f7; --ink-1:#aab3c5; --ink-2:#707a90;
+  --bg-0:#eef1f7; --bg-1:#e5e9f2;
+  --panel:#ffffff;
+  --panel-border:rgba(19,28,48,0.12);
+  --panel-hi:rgba(19,28,48,0.05);
+  --ink-0:#1b2231; --ink-1:#4b5568; --ink-2:#7c8698;
   --gold:#e8b34a; --gold-dim:rgba(232,179,74,0.16);
   --teal:#38c7b8; --teal-dim:rgba(56,199,184,0.16);
   --coral:#ef6a6a; --coral-dim:rgba(239,106,106,0.16);
@@ -24,21 +24,21 @@
 html,body{margin:0;padding:0;}
 body{
   background:
-    radial-gradient(ellipse 1200px 600px at 15% -10%, rgba(139,124,246,0.12), transparent 60%),
-    radial-gradient(ellipse 900px 700px at 100% 0%, rgba(56,199,184,0.10), transparent 55%),
-    linear-gradient(180deg,var(--bg-0),var(--bg-1) 40%,#0b0f18 100%);
+    radial-gradient(ellipse 1200px 600px at 15% -10%, rgba(139,124,246,0.10), transparent 60%),
+    radial-gradient(ellipse 900px 700px at 100% 0%, rgba(56,199,184,0.09), transparent 55%),
+    linear-gradient(180deg,var(--bg-0),var(--bg-1) 45%,#eef1f7 100%);
   background-attachment:fixed;
   color:var(--ink-0); font-family:var(--font-body); min-height:100vh; line-height:1.5;
 }
 ::-webkit-scrollbar{width:10px;height:10px;}
 ::-webkit-scrollbar-track{background:transparent;}
-::-webkit-scrollbar-thumb{background:rgba(255,255,255,0.15);border-radius:10px;}
+::-webkit-scrollbar-thumb{background:rgba(19,28,48,0.22);border-radius:10px;}
 
 .wrap{max-width:1440px;margin:0 auto;padding:0 28px 80px;}
 
 /* topbar */
 .topbar{position:sticky;top:0;z-index:50;backdrop-filter:blur(18px);
-  background:rgba(10,14,23,0.82);border-bottom:1px solid var(--panel-border);}
+  background:rgba(255,255,255,0.85);border-bottom:1px solid var(--panel-border);}
 .topbar-inner{max-width:1440px;margin:0 auto;padding:12px 28px;display:flex;align-items:center;gap:22px;flex-wrap:wrap;}
 .brand{display:flex;align-items:center;gap:11px;}
 .brand-mark{width:34px;height:34px;border-radius:9px;display:flex;align-items:center;justify-content:center;
@@ -98,7 +98,7 @@ section.block{padding:42px 0;border-top:1px solid var(--panel-border);}
 .bars{display:flex;flex-direction:column;gap:9px;}
 .bar-row{display:grid;grid-template-columns:112px 1fr auto;align-items:center;gap:11px;}
 .bar-label{font-size:11.8px;color:var(--ink-1);text-align:right;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
-.bar-track{height:19px;background:rgba(255,255,255,0.05);border-radius:5px;overflow:hidden;position:relative;}
+.bar-track{height:19px;background:rgba(19,28,48,0.07);border-radius:5px;overflow:hidden;position:relative;}
 .bar-fill{height:100%;border-radius:5px;transition:width .5s cubic-bezier(.4,0,.2,1);min-width:2px;}
 .bar-val{font-size:11.5px;font-family:var(--font-mono);color:var(--ink-0);min-width:62px;text-align:right;}
 .bar-val small{color:var(--ink-2);font-size:10px;}
@@ -106,7 +106,7 @@ section.block{padding:42px 0;border-top:1px solid var(--panel-border);}
 /* donut */
 .donut-wrap{display:flex;align-items:center;gap:22px;flex-wrap:wrap;}
 .donut{width:150px;height:150px;border-radius:50%;position:relative;flex-shrink:0;}
-.donut::after{content:'';position:absolute;inset:26px;border-radius:50%;background:#101623;}
+.donut::after{content:'';position:absolute;inset:26px;border-radius:50%;background:#ffffff;}
 .donut-center{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;z-index:2;}
 .donut-center .dv{font-size:23px;font-weight:800;line-height:1;}
 .donut-center .dl{font-size:10px;color:var(--ink-2);margin-top:4px;}
@@ -129,10 +129,10 @@ section.block{padding:42px 0;border-top:1px solid var(--panel-border);}
 /* table */
 .table-scroll{overflow-x:auto;border-radius:12px;border:1px solid var(--panel-border);}
 table.dt{width:100%;border-collapse:collapse;font-size:12.2px;}
-table.dt thead th{background:rgba(255,255,255,0.04);color:var(--ink-1);text-align:left;padding:10px 12px;
+table.dt thead th{background:rgba(19,28,48,0.05);color:var(--ink-1);text-align:left;padding:10px 12px;
   font-weight:700;font-size:10.5px;text-transform:uppercase;letter-spacing:.3px;white-space:nowrap;position:sticky;top:0;}
-table.dt tbody td{padding:9px 12px;border-top:1px solid rgba(255,255,255,0.055);color:var(--ink-0);white-space:nowrap;}
-table.dt tbody tr:hover td{background:rgba(255,255,255,0.035);}
+table.dt tbody td{padding:9px 12px;border-top:1px solid rgba(19,28,48,0.08);color:var(--ink-0);white-space:nowrap;}
+table.dt tbody tr:hover td{background:rgba(19,28,48,0.035);}
 table.dt td.num,table.dt th.num{text-align:right;font-family:var(--font-mono);}
 table.dt td.kw{font-weight:600;}
 .muted{color:var(--ink-2);}
@@ -144,7 +144,7 @@ table.dt td.kw{font-weight:600;}
 .badge.coral{background:var(--coral-dim);color:var(--coral);}
 .badge.violet{background:var(--violet-dim);color:var(--violet);}
 .badge.blue{background:var(--blue-dim);color:var(--blue);}
-.badge.gray{background:rgba(255,255,255,.07);color:var(--ink-2);}
+.badge.gray{background:rgba(19,28,48,.07);color:var(--ink-2);}
 
 /* category tabs */
 .cat-tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px;}
@@ -165,14 +165,14 @@ table.dt td.kw{font-weight:600;}
 .scatter-box{position:relative;width:100%;}
 svg.scatter{width:100%;height:auto;display:block;}
 svg.scatter text{fill:var(--ink-2);font-size:9px;font-family:var(--font-mono);}
-svg.scatter line.grid{stroke:rgba(255,255,255,.07);}
-svg.scatter line.axis{stroke:rgba(255,255,255,.22);}
+svg.scatter line.grid{stroke:rgba(19,28,48,.09);}
+svg.scatter line.axis{stroke:rgba(19,28,48,.28);}
 
 .empty{padding:26px;text-align:center;color:var(--ink-2);font-size:12.5px;
   border:1px dashed var(--panel-border);border-radius:12px;}
 
 .toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:13px;}
-.toolbar input{background:rgba(255,255,255,.05);border:1px solid var(--panel-border);color:var(--ink-0);
+.toolbar input{background:rgba(19,28,48,.04);border:1px solid var(--panel-border);color:var(--ink-0);
   padding:9px 13px;border-radius:9px;font-size:12.5px;width:230px;outline:none;font-family:inherit;}
 .toolbar input::placeholder{color:var(--ink-2);}
 
@@ -557,7 +557,7 @@ function renderMatrix(r){
     },
     afterDatasetsDraw:function(ch){
       var cx=ch.ctx, meta=ch.getDatasetMeta(0);
-      cx.save();cx.font='600 10.5px sans-serif';cx.fillStyle='#eef1f7';cx.textAlign='center';cx.textBaseline='bottom';
+      cx.save();cx.font='600 10.5px sans-serif';cx.fillStyle='#1b2231';cx.textAlign='center';cx.textBaseline='bottom';
       meta.data.forEach(function(pt,i){
         cx.fillText(points[i].d.name, pt.x, pt.y-pt.options.radius-3);
       });
@@ -613,12 +613,12 @@ function renderMatrix(r){
       },
       scales:{
         x:{min:0,max:65,
-          title:{display:true,text:'브랜드 지명 검색 비중 (%)  →  오른쪽일수록 브랜드로 사는 시장',color:'#aab3c5',font:{size:11.5}},
-          grid:{color:'rgba(255,255,255,0.06)'},
+          title:{display:true,text:'브랜드 지명 검색 비중 (%)  →  오른쪽일수록 브랜드로 사는 시장',color:'#4b5568',font:{size:11.5}},
+          grid:{color:'rgba(19,28,48,0.08)'},
           ticks:{color:'#707a90',font:{size:10.5},callback:function(v){return v+'%';}}},
         y:{min:0,max:125,
-          title:{display:true,text:'경쟁강도  →  위일수록 상품 포화',color:'#aab3c5',font:{size:11.5}},
-          grid:{color:'rgba(255,255,255,0.06)'},
+          title:{display:true,text:'경쟁강도  →  위일수록 상품 포화',color:'#4b5568',font:{size:11.5}},
+          grid:{color:'rgba(19,28,48,0.08)'},
           ticks:{color:'#707a90',font:{size:10.5}}}
       }
     },
@@ -654,12 +654,12 @@ function renderMatrixSVG(rank,avgB,avgC){
     var xv=xmax*t/5;s+='<text x="'+X(xv)+'" y="'+(H-P.b+16)+'" text-anchor="middle">'+xv.toFixed(0)+'%</text>';
     var yv=ymax*t/5;s+='<text x="'+(P.l-8)+'" y="'+(Y(yv)+3)+'" text-anchor="end">'+yv.toFixed(0)+'</text>';
   }
-  s+='<text x="'+(W/2)+'" y="'+(H-4)+'" text-anchor="middle" style="fill:#aab3c5;font-size:11px">브랜드 지명 검색 비중 (%)  →  오른쪽일수록 브랜드로 사는 시장</text>';
-  s+='<text transform="translate(16,'+(P.t+(H-P.t-P.b)/2)+') rotate(-90)" text-anchor="middle" style="fill:#aab3c5;font-size:11px">경쟁강도  →  위일수록 상품 포화</text>';
+  s+='<text x="'+(W/2)+'" y="'+(H-4)+'" text-anchor="middle" style="fill:#4b5568;font-size:11px">브랜드 지명 검색 비중 (%)  →  오른쪽일수록 브랜드로 사는 시장</text>';
+  s+='<text transform="translate(16,'+(P.t+(H-P.t-P.b)/2)+') rotate(-90)" text-anchor="middle" style="fill:#4b5568;font-size:11px">경쟁강도  →  위일수록 상품 포화</text>';
   rank.forEach(function(d,i){
     var q=quadrant(d.brandShare,d.comp,avgB,avgC),rad=RAD(d.search),cx=X(d.brandShare),cy=Y(d.comp);
     s+='<circle class="mx-dot" data-i="'+i+'" cx="'+cx+'" cy="'+cy+'" r="'+rad+'" fill="'+q.c+'33" stroke="'+q.c+'" stroke-width="1.8" style="cursor:pointer"/>';
-    s+='<text x="'+cx+'" y="'+(cy-rad-4)+'" text-anchor="middle" style="fill:#eef1f7;font-size:10.5px;font-weight:600;pointer-events:none">'+d.name+'</text>';
+    s+='<text x="'+cx+'" y="'+(cy-rad-4)+'" text-anchor="middle" style="fill:#1b2231;font-size:10.5px;font-weight:600;pointer-events:none">'+d.name+'</text>';
   });
   document.getElementById('mxsvg').innerHTML=s;
   var tip=document.getElementById('matrixTip');
